@@ -16,9 +16,9 @@ Install mocker with following command:
 npm i -g @gzzhanghao/mocker
 ```
 
-Check out mocker's [Getting Started tutorial](/doc/getting-started.md) for a quick Getting Started guide.
+Check out mocker's [Getting Started tutorial](/wiki/Getting-started) for a quick Getting Started guide.
 
-Or check out our [Documentation](/doc/documentation.md) for detailed usage.
+Or check out our [Documentation](/wiki/Documentation.md) for detailed usage.
 
 ## Development
 
