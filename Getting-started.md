@@ -28,7 +28,7 @@ module.exports = {
 }
 ```
 
-Check out our [API documentation](/docs/documentation.md#configurations) for other available options.
+Check out the [documentation](https://github.com/gzzhanghao/mocker/wiki/Documentation#configuration) for other available options.
 
 # Mocking
 
