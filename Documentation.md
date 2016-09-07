@@ -1,6 +1,4 @@
-# Documentation
-
-## CLI usage
+# CLI usage
 
 Usage:
 
@@ -13,7 +11,7 @@ Available options:
 - `-c` / `--config`
   Specify configuration file for mocker. Points to `mocker.config.js` by default.
 
-## Configuration
+# Configuration
 
 Configuration file exports a configuration object:
 
@@ -46,7 +44,7 @@ Available options:
   - PAC
   - SOCKS
 
-## Mockup script API
+# Mockup script API
 
 Mockup script exports a routing object:
 
@@ -64,7 +62,7 @@ export defualt [
 ]
 ```
 
-### Routing
+## Routing
 
 Please check out our [Routing documentation](https://github.com/gzzhanghao/mocker/wiki/Routing) for detailed usage of routing feature in mocker.
 
@@ -118,7 +116,7 @@ Request provides following methods:
 - unsetHeaders(key: __string__): __Request__
 - send(): __Promise&lt;http.IncomingMessage&gt;__
 
-### Response Object
+## Response Object
 
 Response object has following properties:
 
