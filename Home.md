@@ -16,9 +16,9 @@ Install mocker with following command:
 npm i -g @gzzhanghao/mocker
 ```
 
-Check out mocker's [Getting Started tutorial](https://github.com/gzzhanghao/mocker/wiki/Getting-started) for a quick Getting Started guide.
+Check out the [Getting Started tutorial](https://github.com/gzzhanghao/mocker/wiki/Getting-started) for a quick Getting Started guide.
 
-Or check out our [Documentation](https://github.com/gzzhanghao/mocker/wiki/Documentation) for detailed usage.
+Or check out the [Documentation](https://github.com/gzzhanghao/mocker/wiki/Documentation) for detailed usage.
 
 ## Development
 
@@ -37,13 +37,11 @@ Then you can either build mocker once:
 npm run build
 ```
 
-or:
+or let mocker build incrementally when files changed:
 
 ```bash
 npm run watch
 ```
-
-to let mocker build incrementally when files changed.
 
 __Tests__
 
