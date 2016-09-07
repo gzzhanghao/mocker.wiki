@@ -12,7 +12,7 @@ A router config has three kinds of elements: __filters__, __handlers__ and __pac
 
 A __filter__ is generally a malformed URL, it's used to test against with the incoming requests with a set of [matching rules](#matching). Requests that passed the test will get to the handlers behind the filter.
 
-A __handler__ is a function that performs actions to the given requests. It may returns a Promise if the action is async.
+A __handler__ is a function that performs actions to the given requests. It may return a Promise if the action is asynchronous.
 
 A __package__ is an array containing a set of filters, handlers and other packages. We'll introduce package's usages in the [structuring section](#structuring).
 
