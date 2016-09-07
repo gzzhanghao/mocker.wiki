@@ -1,8 +1,6 @@
-# Getting Start
-
 This tutorial will guide you through a small example.
 
-## Installation
+# Installation
 
 Mocker is published under my own npm namespace. Run:
 
@@ -16,7 +14,7 @@ Then mocker is available in your environment:
 mocker -h
 ```
 
-## Configuration
+# Configuration
 
 Let's begin with an empty directory.
 
@@ -32,7 +30,7 @@ module.exports = {
 
 Check out our [API documentation](/docs/documentation.md#configurations) for other available options.
 
-## Mocking
+# Mocking
 
 Create the `src` directory, along with a file named `index.js` inside. Put the following content into `index.js`:
 
@@ -64,7 +62,7 @@ If everything goes well, it should display something like:
 20160905 12:00:00 HTTPS server listening at 64000
 ```
 
-## Hacking
+# Hacking
 
 Make sure your browser's requests goes through mocker's HTTP proxy server, which is `http://localhost:8080` in the example above.
 
