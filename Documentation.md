@@ -66,7 +66,7 @@ export defualt [
 
 ### Routing
 
-Please check out our [Routing documentation](https://github.com/wiki/Routing) for detailed usage of routing feature in mocker.
+Please check out our [Routing documentation](https://github.com/gzzhanghao/mocker/wiki/Routing) for detailed usage of routing feature in mocker.
 
 ### Request object
 
