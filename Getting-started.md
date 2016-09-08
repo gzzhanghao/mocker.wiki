@@ -37,6 +37,7 @@ Create the `src` directory, along with a file named `index.js` inside. Put the f
 ```javascript
 exports.default = [
   '//mocker.io', (req, res) => {
+    res.headers['content-type'] = 'text/html'
     res.body = '<h1>It works!</h1>'
     return false
   },
@@ -71,3 +72,18 @@ Open http://mocker.io in your browser, it should display `It works!`.
 If you'd like to hijack HTTPS requests, you should add mocker's certificate to browser's __Trusted Root Certification Authorities__ store. In the example above, mocker stores its self-signed root certificate as `keys/cert.pem`.
 
 After trusting mocker's root certificate, you can open https://mocker.io to check if mocker works as expected. If not, feel free to create an issue.
+
+# Mocker utils
+
+Mocker utils provides us a set of useful tools in mockup scripts. The example above is identical with the following example:
+
+```javascript
+import { html, pass } from '@gzzhanghao/mocker-utils'
+
+export default [
+  '//mocker.io', html('<h1>It works!</h1>'),
+  '', pass,
+]
+```
+
+For detailed usage of mocker-utils, check out it's documentation [here](https://github.com/gzzhanghao/mocker-utils).
