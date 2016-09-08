@@ -20,6 +20,8 @@ Check out the [Getting Started tutorial](https://github.com/gzzhanghao/mocker/wi
 
 Or check out the [Documentation](https://github.com/gzzhanghao/mocker/wiki/Documentation) for detailed usage.
 
+Further, we have packaged some useful utilities functions in [mocker-utils](https://github.com/gzzhanghao/mocker-utils), which is really helpful when you want to build a large mockup script project.
+
 ## Development
 
 Mocker is written in ES2015, so make sure your node.js supports ES0215 features such as generator.
