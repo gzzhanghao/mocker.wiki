@@ -1,50 +1,9 @@
-# Mocker
+__Hi there, welcome to mocker!__
 
-Yet another debugging proxy.
+Please check out our [Getting Started tutorial](https://github.com/gzzhanghao/mocker/wiki/Getting-started) to getting started with mocker.
 
-__Key features__
+Or you can check our our [Documentation](https://github.com/gzzhanghao/mocker/wiki/Documentation) for in-depth usage.
 
-- Hijacking HTTP(s) requests with node.js
-- Full-featured routing
-- Various upstream type
+Before you start creating a mockup script project, take a minute to check out [mocker-utils](github.com/gzzhanghao/mocker-utils) package, which provides you a set of useful utility functions. It's really helpful when building a large mockup script project.
 
-## Getting started
-
-Install mocker with following command:
-
-```bash
-npm i -g @gzzhanghao/mocker
-```
-
-Check out the [Getting Started tutorial](https://github.com/gzzhanghao/mocker/wiki/Getting-started) for a quick Getting Started guide.
-
-Or check out the [Documentation](https://github.com/gzzhanghao/mocker/wiki/Documentation) for detailed usage.
-
-Further, we have packaged some useful utilities functions in [mocker-utils](https://github.com/gzzhanghao/mocker-utils), which is really helpful when you want to build a large mockup script project.
-
-## Development
-
-Mocker is written in ES2015, so make sure your node.js supports ES0215 features such as generator.
-
-__Setup__
-
-```bash
-git clone https://github.com/gzzhanghao/mocker.git
-cd mocker && npm i
-```
-
-Then you can either build mocker once:
-
-```bash
-npm run build
-```
-
-or let mocker build incrementally when files changed:
-
-```bash
-npm run watch
-```
-
-__Tests__
-
-Tests are missing, it'll be great if you can bring it to us. :P
+Have fun with mocker!
