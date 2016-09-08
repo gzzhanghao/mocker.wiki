@@ -4,6 +4,6 @@ Please check out our [Getting Started tutorial](https://github.com/gzzhanghao/mo
 
 Or you can check our our [Documentation](https://github.com/gzzhanghao/mocker/wiki/Documentation) for in-depth usage.
 
-Before you start creating a mockup script project, take a minute to check out [mocker-utils](github.com/gzzhanghao/mocker-utils) package, which provides you a set of useful utility functions. It's really helpful when building a large mockup script project.
+Before you start creating a mockup script project, take a minute to check out [mocker-utils](https://github.com/gzzhanghao/mocker-utils) package, which provides you a set of useful utility functions. It's really helpful when building a large mockup script project.
 
 Have fun with mocker!
