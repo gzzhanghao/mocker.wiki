@@ -69,6 +69,8 @@ A pattern is generally a malformed url. Mocker will parse the pattern as a url a
 - query
   Match request's query. e.g. `?exists&strict=equals`
 
+Note that we can omit all of these components, which leads to an empty pattern. The pattern will match all requests in that case.
+
 ## Handler
 
 A handler is a function that accepts the request object and returns the response object.
