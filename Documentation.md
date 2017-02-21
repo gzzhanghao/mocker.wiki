@@ -32,7 +32,7 @@ Available options:
 
 Mockup script exports a routing object:
 
-```javascripts
+```javascript
 exports.default = [
   // routing
 ]
