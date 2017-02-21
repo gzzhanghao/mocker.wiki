@@ -79,11 +79,13 @@ A handler is a function that accepts the request object and returns the response
 type Handler = (Request) =>
   void |
   Handler |
-  Request |
-  Promise<void|Handler|Request>
+  Response |
+  Promise<void|Handler|Response>
 ```
 
 When handler returns another handler, mocker will invoke the returned handler recursively.
+
+When it returns an object, mocker will stop processing the request and treat the object as a Response object.
 
 ### Sub-router
 
