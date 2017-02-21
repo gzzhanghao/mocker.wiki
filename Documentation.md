@@ -48,7 +48,44 @@ export default [
 
 ## Routing
 
-Please check out our [Routing documentation](https://github.com/gzzhanghao/mocker/wiki/Routing) for detailed usage of routing feature in mocker.
+Routing object contains three kinds of elements:
+
+- A `string` represents a __pattern__ which is used to match specific request.
+- A `function` represents a __handler__ which accepts requests that matches patterns above.
+- An `array` represents a __sub-router__ which contains sub-rules under current context.
+
+## Pattern
+
+A pattern is generally a malformed url. Mocker will parse the pattern as a url and match requests with these url components with following rules:
+
+- protocol
+  Match request's protocol, accepts multiple protocols. e.g. `http:|https:`
+- hostname
+  Match request's hostname, supports wildcard DNS rules. e.g. `*.*.github.com`
+- port
+  Match request's port, accepts multiple ports. e.g. `80|8081`
+- pathname
+  Match request's pathname, supports path parameters. e.g. `/:param/::longParam`
+- query
+  Match request's query. e.g. `?exists&strict=equals`
+
+## Handler
+
+A handler is a function that accepts the request object and returns the response object.
+
+```typescript
+type Handler = (Request) =>
+  void |
+  Handler |
+  Request |
+  Promise<void|Handler|Request>
+```
+
+When handler returns another handler, mocker will invoke the returned handler recursively.
+
+## Sub-router
+
+TBD.
 
 ## Request object
 
@@ -90,10 +127,20 @@ In particular, __servername__ is related to __headers.host__. While __href__ is 
 
 __Methods__
 
-Request provides following methods:
+Request objects has following methods:
 
 - setQuery(query: __Object__): __Request__
 - unsetQuery(key: __string__): __Request__
 - setHeaders(headers: __Object__): __Request__
 - unsetHeaders(key: __string__): __Request__
 - send(): __Promise&lt;http.IncomingMessage&gt;__
+
+## Response object
+
+A response object contains following properties:
+
+- statusCode: __number__
+- headers: __Object__
+- body: __string|Buffer|Readable__
+
+The __body__ field can be omitted if the response object itself is a __Readable__.
