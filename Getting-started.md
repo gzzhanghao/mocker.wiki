@@ -53,7 +53,7 @@ Make sure your browser's requests goes through mocker's HTTP server, which is `h
 
 Open <a href="http://mocker.io" target="_blank">http://mocker.io</a> with your browser, it should display `It works!`.
 
-# Hacking
+# HTTPS support
 
 If you'd like to hijack HTTPS requests, you should add mocker's certificate to browser's __Trusted Root Certification Authorities__ store. In the example above, mocker stores its self-signed root certificate as `keys/cert.pem`.
 
