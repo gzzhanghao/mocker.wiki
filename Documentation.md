@@ -54,7 +54,7 @@ Routing object contains three kinds of elements:
 - A `function` represents a __handler__ which accepts requests that matches patterns above.
 - An `array` represents a __sub-router__ which contains sub-rules under current context.
 
-## Pattern
+### Pattern
 
 A pattern is generally a malformed url. Mocker will parse the pattern as a url and match requests with these url components with following rules:
 
@@ -71,7 +71,7 @@ A pattern is generally a malformed url. Mocker will parse the pattern as a url a
 
 Note that we can omit all of these components, which leads to an empty pattern. The pattern will match all requests in that case.
 
-## Handler
+### Handler
 
 A handler is a function that accepts the request object and returns the response object.
 
@@ -85,7 +85,7 @@ type Handler = (Request) =>
 
 When handler returns another handler, mocker will invoke the returned handler recursively.
 
-## Sub-router
+### Sub-router
 
 TBD.
 
