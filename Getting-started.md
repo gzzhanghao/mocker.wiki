@@ -36,7 +36,7 @@ exports.default = [
 ]
 ```
 
-Then startup your own HTTP debugging proxy:
+Then startup your HTTP debugging proxy:
 
 ```bash
 mocker
