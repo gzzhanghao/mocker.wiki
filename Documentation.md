@@ -64,7 +64,7 @@ A pattern is generally a malformed url. Mocker will parse the pattern as a url a
 - pathname, supports path parameters. e.g. `/:param/::longParam`
 - query, supports query matching. e.g. `?exists&strict=equals`
 
-Note that we can omit all of these components, which leads to an empty pattern. The pattern will match all requests in that case.
+Note that all of these components are optional.
 
 ### Handler
 
