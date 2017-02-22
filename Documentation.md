@@ -84,7 +84,30 @@ When it returns an object, mocker will stop processing the request and treat the
 
 ### Sub-router
 
-TBD.
+For convenience, mocker will flatten mockup rules when it receive it.
+
+e.g.
+
+```javascript
+export default [
+  '//mocker.io/foo', [
+    handler1,
+    'bar',
+    handler2,
+    handler3,
+  ],
+]
+```
+
+The rules above are identical with following rules:
+
+```javascript
+export default [
+  '//mocker.io/foo', handler1,
+  '//mocker.io/foobar', handler2,
+  '//mocker.io/foobar', handler3,
+]
+```
 
 ## Request object
 
