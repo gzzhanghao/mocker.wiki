@@ -58,16 +58,11 @@ Routing object contains three kinds of elements:
 
 A pattern is generally a malformed url. Mocker will parse the pattern as a url and match requests with these url components with following rules:
 
-- protocol
-  Match request's protocol, accepts multiple protocols. e.g. `http:|https:`
-- hostname
-  Match request's hostname, supports wildcard DNS rules. e.g. `*.*.github.com`
-- port
-  Match request's port, accepts multiple ports. e.g. `80|8081`
-- pathname
-  Match request's pathname, supports path parameters. e.g. `/:param/::longParam`
-- query
-  Match request's query. e.g. `?exists&strict=equals`
+- protocol, accepts multiple protocols. e.g. `http:|https:`
+- hostname, supports wildcard DNS rules. e.g. `*.*.github.com`
+- port, accepts multiple ports. e.g. `80|8081`
+- pathname, supports path parameters. e.g. `/:param/::longParam`
+- query, supports query matching. e.g. `?exists&strict=equals`
 
 Note that we can omit all of these components, which leads to an empty pattern. The pattern will match all requests in that case.
 
